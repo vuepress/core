@@ -25,14 +25,14 @@
     "@vuepress/bundler-rspack": "workspace:*",
     "@vuepress/bundler-vite": "workspace:*",
     "@vuepress/bundler-webpack": "workspace:*",
-    "sass": "^1.108.2",
-    "sass-embedded": "^1.108.2",
+    "sass": "^1.109.0",
+    "sass-embedded": "^1.109.0",
     "sass-loader": "^17.1.1",
     "vue": "catalog:vue",
     "vuepress": "workspace:*"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.66.0",
     "cross-env": "^10.1.0",
     "serve": "^14.2.8"
   }
