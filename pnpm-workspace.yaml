@@ -8,17 +8,23 @@ allowBuilds:
 
 catalogs:
   vite:
-    '@vitejs/plugin-vue': ^6.0.11
-    '@vitest/coverage-istanbul': ^5.1.1
-    rolldown: ^1.3.3
-    tsdown: ^0.23.7
-    vite: ^8.3.8
-    vitest: ^5.1.1
+    '@vitejs/plugin-vue': ^6.1.1
+    '@vitest/coverage-istanbul': ^5.1.2
+    rolldown: ^1.5.0
+    tsdown: ^0.23.10
+    vite: ^8.4.2
+    vitest: ^5.1.2
   vue:
-    vue: ^3.5.46
-    vue-router: ^5.5.1
+    vue: ^3.5.47
+    vue-router: ^5.7.1
 
 minimumReleaseAgeExclude:
   - '@mdit-vue/*'
   - '@meteorlxy/*'
   - '@vuepress/*'
+
+permissions:
+  taze:
+    skills: true
+  tsdown:
+    skills: true

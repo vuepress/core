@@ -44,7 +44,7 @@
     "@vuepress/shared": "workspace:*",
     "@vuepress/utils": "workspace:*",
     "cac": "^7.1.1",
-    "chokidar": "^6.0.0",
+    "chokidar": "^6.0.1",
     "envinfo": "^7.21.0",
     "rolldown": "catalog:vite"
   },
