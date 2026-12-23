@@ -8,17 +8,53 @@ allowBuilds:
 
 catalogs:
   vite:
-    '@vitejs/plugin-vue': ^6.0.11
-    '@vitest/coverage-istanbul': ^5.1.1
-    rolldown: ^1.3.3
-    tsdown: ^0.23.7
-    vite: ^8.3.8
-    vitest: ^5.1.1
+    '@vitejs/plugin-vue': ^6.1.2
+    '@vitest/coverage-istanbul': ^5.1.2
+    rolldown: ^1.5.1
+    tsdown: ^0.23.11
+    vite: ^8.4.5
+    vitest: ^5.1.2
   vue:
-    vue: ^3.5.46
-    vue-router: ^5.5.1
+    vue: ^3.5.48
+    vue-router: ^5.7.6
 
 minimumReleaseAgeExclude:
   - '@mdit-vue/*'
   - '@meteorlxy/*'
   - '@vuepress/*'
+  - '@oxfmt/*'
+  - '@oxlint/*'
+  - '@rspack/dev-middleware@2.0.7'
+  - '@rspack/dev-server@2.2.4'
+  - '@typescript-native-bridge/darwin-arm64@6.0.3-tsgo.7.1.2.bridge.1'
+  - '@typescript-native-bridge/darwin-x64@6.0.3-tsgo.7.1.2.bridge.1'
+  - '@typescript-native-bridge/linux-arm64@6.0.3-tsgo.7.1.2.bridge.1'
+  - '@typescript-native-bridge/linux-arm@6.0.3-tsgo.7.1.2.bridge.1'
+  - '@typescript-native-bridge/linux-x64@6.0.3-tsgo.7.1.2.bridge.1'
+  - '@typescript-native-bridge/win32-arm64@6.0.3-tsgo.7.1.2.bridge.1'
+  - '@typescript-native-bridge/win32-x64@6.0.3-tsgo.7.1.2.bridge.1'
+  - oxfmt
+  - oxlint
+  - sass-embedded-all-unknown@2.3.0
+  - sass-embedded-android-arm64@2.3.0
+  - sass-embedded-android-arm@2.3.0
+  - sass-embedded-android-riscv64@2.3.0
+  - sass-embedded-android-x64@2.3.0
+  - sass-embedded-darwin-arm64@2.3.0
+  - sass-embedded-darwin-x64@2.3.0
+  - sass-embedded-linux-arm64@2.3.0
+  - sass-embedded-linux-arm@2.3.0
+  - sass-embedded-linux-musl-arm64@2.3.0
+  - sass-embedded-linux-musl-arm@2.3.0
+  - sass-embedded-linux-musl-riscv64@2.3.0
+  - sass-embedded-linux-musl-x64@2.3.0
+  - sass-embedded-linux-riscv64@2.3.0
+  - sass-embedded-linux-x64@2.3.0
+  - sass-embedded-unknown-all@2.3.0
+  - sass-embedded-win32-arm64@2.3.0
+  - sass-embedded-win32-x64@2.3.0
+  - sass-embedded@2.3.0
+  - sass@2.3.0
+  - taze@21.4.0
+  - typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.1
+  - webpack@5.114.2
