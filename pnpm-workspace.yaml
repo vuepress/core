@@ -18,6 +18,9 @@ catalogs:
     vue: ^3.5.48
     vue-router: ^5.7.6
 
+overrides:
+  '@types/body-parser': ^1.19.6
+
 minimumReleaseAgeExclude:
   - '@mdit-vue/*'
   - '@meteorlxy/*'
