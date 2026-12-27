@@ -41,10 +41,12 @@
   },
   "dependencies": {
     "@vue/devtools-api": "^8.2.1",
-    "@vue/devtools-kit": "^8.2.1",
     "@vuepress/shared": "workspace:*",
     "vue": "catalog:vue",
     "vue-router": "catalog:vue"
+  },
+  "devDependencies": {
+    "@vue/devtools-kit": "^8.2.1"
   },
   "tsdown": {
     "deps": {
