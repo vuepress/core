@@ -33,5 +33,6 @@
     "vuepress",
     "vueuse"
   ],
-  "typescript.tsdk": "node_modules/typescript/lib"
+  "js/ts.contentMappers.enabled": true,
+  "js/ts.tsdk.path": "node_modules/typescript/lib"
 }

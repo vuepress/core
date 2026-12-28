@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "pnpm -r --workspace-concurrency=1 --stream build",
-    "check-types": "node scripts/vue-tsc.cjs --noEmit",
+    "check-types": "tsc --noEmit --runExternalCode",
     "clean": "pnpm run --parallel --stream clean",
     "format": "oxfmt",
     "lint": "oxlint && oxfmt --check",
@@ -22,30 +22,30 @@
     "test:unit:cov": "vitest run --coverage"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
-    "@commitlint/types": "^21.2.3",
-    "@types/node": "^26.6.6",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/types": "^21.3.0",
+    "@types/node": "^26.6.12",
     "@types/webpack-env": "^1.18.8",
     "@vitest/coverage-istanbul": "catalog:vite",
+    "@vue/content-mapper": "4.0.0-alpha.20",
     "@vuepress/oxfmt-config": "^8.3.0",
     "@vuepress/oxlint-config": "^8.3.0",
     "@vuepress/tsconfig": "^8.2.1",
     "bumpp": "^12.3.0",
     "conventional-changelog": "^8.1.3",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.2",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
-    "oxlint-tsgolint": "^7.0.2008",
-    "rimraf": "^6.1.4",
-    "taze": "^21.3.0",
+    "lint-staged": "^17.7.1",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "rimraf": "^6.1.6",
+    "taze": "^21.4.0",
     "tsdown": "catalog:vite",
-    "typescript": "^7.0.2",
-    "typescript-native-bridge": "6.0.3-bridge.19.tsgo.7.0.2",
+    "tsrs": "^7.1.0",
+    "typescript": "^7.1.2",
     "vite": "catalog:vite",
-    "vitest": "catalog:vite",
-    "vue-tsc": "^3.3.14"
+    "vitest": "catalog:vite"
   },
   "lint-staged": {
     "*.!(cjs|js|ts|vue)": "oxfmt --no-error-on-unmatched-pattern",
@@ -57,11 +57,11 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.18.0"
+      "version": "12.31.0"
     },
     "runtime": {
       "name": "node",
-      "version": "26.13.1"
+      "version": "26.15.1"
     }
   }
 }

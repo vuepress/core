@@ -1,5 +1,13 @@
+import { resolve } from 'node:path'
+
 import { vuepress } from '@vuepress/oxlint-config'
 import type { OxlintConfig } from 'oxlint'
+
+process.env.OXLINT_TSGOLINT_PATH ??= resolve(
+  import.meta.dirname,
+  `node_modules/.bin/tsrs-lint${process.platform === 'win32' ? '.cmd' : ''}`,
+)
+process.env.TSRS_LINT_RUN_EXTERNAL_CODE ??= '1'
 
 const config: OxlintConfig = vuepress({
   options: {
