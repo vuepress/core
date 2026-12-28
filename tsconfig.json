@@ -17,5 +17,15 @@
     "scripts/**/*",
     "*.config.ts"
   ],
-  "exclude": ["node_modules", ".temp", "lib", "dist"]
+  "exclude": ["node_modules", ".temp", "lib", "dist"],
+  "contentMappers": [
+    {
+      "package": "@vue/content-mapper",
+      "extensions": [".vue"],
+      "include": ["e2e/**/*", "**/.vuepress/**/*"],
+      "options": {
+        "target": 3.5
+      }
+    }
+  ]
 }

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "pnpm -r --workspace-concurrency=1 --stream build",
-    "check-types": "tsc --noEmit --runExternalCode -p tsconfig.vue.json",
+    "check-types": "tsc --noEmit --runExternalCode",
     "clean": "pnpm run --parallel --stream clean",
     "format": "oxfmt",
     "lint": "oxlint && oxfmt --check",
@@ -42,6 +42,7 @@
     "rimraf": "^6.1.6",
     "taze": "^21.4.0",
     "tsdown": "catalog:vite",
+    "tsrs": "^7.1.0",
     "typescript": "^7.1.2",
     "vite": "catalog:vite",
     "vitest": "catalog:vite"
