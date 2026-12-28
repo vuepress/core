@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { Content } from 'vuepress/client'
+
 import styles from '../styles/styles.module.css'
 import variables from '../styles/variables.module.scss'
 </script>

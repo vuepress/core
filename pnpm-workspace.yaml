@@ -10,13 +10,13 @@ catalogs:
   vite:
     '@vitejs/plugin-vue': ^6.1.2
     '@vitest/coverage-istanbul': ^5.1.2
-    rolldown: ^1.5.1
-    tsdown: ^0.23.11
-    vite: ^8.4.5
+    rolldown: ^1.6.0
+    tsdown: ^0.23.13
+    vite: ^8.4.6
     vitest: ^5.1.2
   vue:
     vue: ^3.5.48
-    vue-router: ^5.7.6
+    vue-router: ^5.7.7
 
 minimumReleaseAgeExclude:
   - '@mdit-vue/*'
@@ -26,13 +26,7 @@ minimumReleaseAgeExclude:
   - '@oxlint/*'
   - '@rspack/dev-middleware@2.0.7'
   - '@rspack/dev-server@2.2.4'
-  - '@typescript-native-bridge/darwin-arm64@6.0.3-tsgo.7.1.2.bridge.1'
-  - '@typescript-native-bridge/darwin-x64@6.0.3-tsgo.7.1.2.bridge.1'
-  - '@typescript-native-bridge/linux-arm64@6.0.3-tsgo.7.1.2.bridge.1'
-  - '@typescript-native-bridge/linux-arm@6.0.3-tsgo.7.1.2.bridge.1'
-  - '@typescript-native-bridge/linux-x64@6.0.3-tsgo.7.1.2.bridge.1'
-  - '@typescript-native-bridge/win32-arm64@6.0.3-tsgo.7.1.2.bridge.1'
-  - '@typescript-native-bridge/win32-x64@6.0.3-tsgo.7.1.2.bridge.1'
+  - markdown-it@15.2.2
   - oxfmt
   - oxlint
   - sass-embedded-all-unknown@2.3.0
@@ -56,5 +50,4 @@ minimumReleaseAgeExclude:
   - sass-embedded@2.3.0
   - sass@2.3.0
   - taze@21.4.0
-  - typescript-native-bridge@6.0.3-tsgo.7.1.2.bridge.1
   - webpack@5.114.2

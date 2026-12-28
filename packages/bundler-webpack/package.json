@@ -63,7 +63,7 @@
     "vue": "catalog:vue",
     "vue-loader": "^17.4.2",
     "vue-router": "catalog:vue",
-    "webpack": "^5.114.2",
+    "webpack": "^5.114.4",
     "webpack-dev-server": "^6.4.1",
     "webpack-merge": "^6.0.1",
     "webpack-v5-chain": "^2.2.0"

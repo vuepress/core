@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "contentMappers": [
+    {
+      "package": "@vue/content-mapper",
+      "extensions": [".vue"],
+      "include": ["e2e/**/*", "**/.vuepress/**/*"],
+      "options": {
+        "target": 3.5
+      }
+    }
+  ]
+}

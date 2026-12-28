@@ -42,7 +42,7 @@
   },
   "dependencies": {
     "@rspack/core": "^2.3.7",
-    "@rspack/dev-server": "^2.2.4",
+    "@rspack/dev-server": "^2.2.5",
     "@vuepress/bundlerutils": "workspace:*",
     "@vuepress/client": "workspace:*",
     "@vuepress/core": "workspace:*",

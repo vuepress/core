@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "pnpm -r --workspace-concurrency=1 --stream build",
-    "check-types": "node scripts/vue-tsc.cjs --noEmit",
+    "check-types": "tsc --noEmit --runExternalCode -p tsconfig.vue.json",
     "clean": "pnpm run --parallel --stream clean",
     "format": "oxfmt",
     "lint": "oxlint && oxfmt --check",
@@ -28,6 +28,7 @@
     "@types/node": "^26.6.12",
     "@types/webpack-env": "^1.18.8",
     "@vitest/coverage-istanbul": "catalog:vite",
+    "@vue/content-mapper": "4.0.0-alpha.20",
     "@vuepress/oxfmt-config": "^8.3.0",
     "@vuepress/oxlint-config": "^8.3.0",
     "@vuepress/tsconfig": "^8.2.1",
@@ -42,10 +43,8 @@
     "taze": "^21.4.0",
     "tsdown": "catalog:vite",
     "typescript": "^7.1.2",
-    "typescript-native-bridge": "6.0.3-tsgo.7.1.2.bridge.1",
     "vite": "catalog:vite",
-    "vitest": "catalog:vite",
-    "vue-tsc": "^3.4.4"
+    "vitest": "catalog:vite"
   },
   "lint-staged": {
     "*.!(cjs|js|ts|vue)": "oxfmt --no-error-on-unmatched-pattern",
@@ -57,7 +56,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.30.1"
+      "version": "12.31.0"
     },
     "runtime": {
       "name": "node",
